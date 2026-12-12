@@ -7,8 +7,5 @@ Website portofolio pribadi berisi profil, skill, pengalaman, proyek, sertifikat,
 - CSS
 - JavaScript
 
-## Demo
-https://nurussaidatilchamidah.github.io/Portfolio-Pribadi/
-
 ## Cara Menjalankan
 Buka `index.html` di browser, atau kunjungi link demo di atas.
